@@ -6,6 +6,8 @@ import = [
 [window]
 decorations = "None"
 opacity = 0.8
+padding = { x = 5, y = 0 }
+dynamic_padding = true
 
 [font]
 #normal = { family = "FiraCode Nerd Font Mono", style= "Regular" }
